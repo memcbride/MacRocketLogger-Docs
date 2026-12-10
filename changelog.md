@@ -4,7 +4,10 @@ Notable user-facing updates to **MacRocketLogger** are tracked here as features 
 
 ---
 
-## 2026-12-09
+## 2026-12-09 (v0.9.0)
+- **Versioning & iOS About Screen:**
+  - Established semantic beta versioning starting at **`0.9.0 (1)`** across macOS and iOS.
+  - Added an **About** screen on iOS/iPadOS (in the sidebar footer and Tools menu) displaying the app version, build number, Beta badge, and one-tap **Copy Version Info**.
 - **Altimeters & Telemetry (Stage 1):**
   - Added a new **Altimeters** section in the sidebar to catalog your telemetry units (*PerfectFlite FireFly*, *Jolly Logic AltimeterThree*, *Blue Raven*, *Eggtimer*, or custom), view peak altitude/speed records, and browse flight history per device.
   - Added **Flight Telemetry** logging inside Launch Detail supporting one or multiple altimeters per launch.

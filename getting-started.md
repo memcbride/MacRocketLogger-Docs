@@ -40,9 +40,7 @@ MacRocketLogger stores all records using **SwiftData** configured with **CloudKi
 
 ---
 
-## macOS Menu Bar Commands
+## macOS Menu Bar & App Version
 
-On macOS, import and export actions are available directly from the menu bar:
-- **File → Import JSON** — Auto-Detect or import a specific model type
-- **File → Export JSON** — Export All Data or a single section
-- **MacRocketLogger → Settings… (`⌘,`)** — View app version, iCloud sync status, and Sample Data / Reset controls
+- **macOS:** Use **File → Import JSON**, **File → Export JSON**, or **MacRocketLogger → Settings… (`⌘,`)** to view the app version/build, iCloud sync info, and Sample Data / Reset tools.
+- **iOS / iPadOS:** Tap **About** at the bottom of the sidebar (or in the **Tools (`•••`)** menu) to view the current version & build number and copy it for feedback or bug reports.
