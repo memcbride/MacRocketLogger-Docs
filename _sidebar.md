@@ -5,6 +5,7 @@
   * [Launches](launches.md)
   * [Rockets](rockets.md)
   * [Motors & ThrustCurve](motors.md)
+  * [Altimeters & Telemetry](altimeters-telemetry.md)
   * [Launch Locations](locations.md)
   * [Checklist Templates](checklist-templates.md)
 

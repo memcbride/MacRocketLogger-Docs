@@ -4,6 +4,14 @@ Notable user-facing updates to **MacRocketLogger** are tracked here as features 
 
 ---
 
+## 2026-12-09
+- **Altimeters & Telemetry (Stage 1):**
+  - Added a new **Altimeters** section in the sidebar to catalog your telemetry units (*PerfectFlite FireFly*, *Jolly Logic AltimeterThree*, *Blue Raven*, *Eggtimer*, or custom), view peak altitude/speed records, and browse flight history per device.
+  - Added **Flight Telemetry** logging inside Launch Detail supporting one or multiple altimeters per launch.
+  - Added tailored direct display entry for **PerfectFlite FireFly** (`Peak Altitude (ft)`, `Maximum Speed (ft/s)`, `Time to Apogee (s)`, `Total Flight Time (s)`, `Descent Rate (ft/s)`).
+  - Added native **Jolly Logic AltimeterThree `.xlsx` report import** (parsing both Info summary metrics and Data time-series) with interactive **Swift Charts** altitude and acceleration plots, plus **`.png` flight graph image attachment** with full-size viewer.
+  - Extended JSON Import/Export and Sample Data to include Altimeters and launch telemetry summaries.
+
 ## 2026-12-08
 - **Interactive ThrustCurve.org Motor Search Picker:** Added a full-screen searchable ThrustCurve.org motor browser inside the Motor form with live filtering by manufacturer (`Estes`, `AeroTech`, `Quest`, `CTI`), impulse class (`1/8A`–`O`), usage (`SU`/`RMS`), diameter (`13 mm`–`98 mm`), and out-of-production (`OOP`) availability, plus one-click delay selection and auto-fill of `N·s` impulse.
 - **User Manual Wiki:** Created the searchable MacRocketLogger wiki manual covering Launches, Rockets, Motors, Locations, Checklist Templates, and JSON Import/Export.

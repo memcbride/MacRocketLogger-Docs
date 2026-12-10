@@ -2,7 +2,7 @@
 
 MacRocketLogger uses a three-column **Navigation Split View** designed for fast field use on macOS and iOS:
 
-1. **Sidebar (Left):** Switch between the five core sections (**Launches**, **Rockets**, **Motors**, **Locations**, and **Checklist Templates**) with live record count badges, plus **Quick Start** data tools.
+1. **Sidebar (Left):** Switch between the six core sections (**Launches**, **Rockets**, **Motors**, **Altimeters**, **Locations**, and **Checklist Templates**) with live record count badges, plus **Quick Start** data tools.
 2. **Content List (Middle):** Search, filter, add, edit, or right-click/swipe to manage records in the active section.
 3. **Detail Pane (Right):** Inspect full specifications, interactive maps, live motor inventory controls, and flight checklists.
 
@@ -19,6 +19,7 @@ You can access data setup and reset tools from three places:
 Adds a complete starter set so you can explore the full launch workflow right away:
 - **1 Rocket:** Estes *Big Bertha* (`EST-1948`, 62.4 g, Single motor, Launch Lug, Parachute)
 - **1 Motor:** Estes `C6-3` (8.82 N·s, SU, 3 available)
+- **2 Altimeters:** *PerfectFlite FireFly* and *AltimeterThree*
 - **1 Launch Location:** *Sod Farm Launch Site* (`40.1164, -83.1490`, 925 ft)
 - **2 Checklist Templates:** *Motor & Recovery Prep* (*At Field Prep*) and *Pad Setup & Final Check* (*At Rocket Pad*)
 - **1 Planned Launch:** Links the sample rocket, motor, location, and frozen snapshots of both checklists.

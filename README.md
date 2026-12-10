@@ -15,6 +15,7 @@ Welcome to the official manual for **MacRocketLogger**—a native macOS and iOS 
 | **[Launches](launches.md)** | Plan and log every flight | Multi-motor (Single, MultiStage, Cluster) slots, phase-grouped checklist snapshots, completion timestamps, automatic motor stock deduction |
 | **[Rockets](rockets.md)** | Manage your rocket hangar | Kit/model numbers, build versions, status lifecycle, launch guide & recovery types, direct RockSim (`.rkt`) file launcher, flight history |
 | **[Motors & ThrustCurve](motors.md)** | Track motor inventory & specs | Built-in live ThrustCurve.org search and auto-fill, separate motor type & delay fields, SU/RMS tracking, quick restock controls |
+| **[Altimeters & Telemetry](altimeters-telemetry.md)** | Catalog altimeters & log flight data | Direct PerfectFlite FireFly readout entry, Jolly Logic AltimeterThree `.xlsx` report import & `.png` graph attachment, interactive Swift Charts flight profiles |
 | **[Launch Locations](locations.md)** | Catalog launch fields | Interactive Apple Maps pin picker, automatic USGS 3DEP elevation lookup, Hybrid/Standard/Satellite maps, live flight counts |
 | **[Checklist Templates](checklist-templates.md)** | Standardize flight safety | 7 flight phases, Low/Mid/High-Power classifications, frozen snapshot copying so old flight logs never change |
 | **[JSON Import & Export](json-import-export.md)** | Backup & spreadsheet import | Full or per-section JSON export, Auto-Detect import, spreadsheet-friendly column aliases, interactive duplicate conflict resolution |

@@ -8,7 +8,7 @@ The **Launches** section is your active flight log and launch-day checklist runn
 
 - **Status Filter:** Switch between **All**, **Planned**, and **Completed** using the segmented control at the top of the list.
 - **Search:** Search across rocket name, motor designation, field location, and flight notes.
-- **Row Overview:** Each launch row displays the rocket name, formatted motor badge (e.g., `C6-3`, `D12-0 → C6-5`, or `3× C6-3`), status pill, date/time, location name, and an inline checklist progress bar (`completed/total`).
+- **Row Overview:** Each launch row displays the rocket name, formatted motor badge (e.g., `C6-3`, `D12-0 → C6-5`, or `3× C6-3`), status pill, date/time, location name, peak recorded altitude (when telemetry is logged), and an inline checklist progress bar (`completed/total`).
 - **Context Menu (Right-Click / Long-Press):** Quickly **Edit Launch**, **Mark Completed** / **Mark as Planned**, or **Delete Launch**.
 
 ---
@@ -48,6 +48,10 @@ Select a launch in the list to open **Launch Detail**:
 - Displays the rocket name and model number, date/time, launch status badge, formatted motor summary, total combined impulse in `N·s`, field location, site elevation, and notes.
 - For multi-motor launches (staged or clustered), a **Motors Loaded** card lists each stage/slot with its designation and `SU`/`RMS` badge.
 - Shows an **Overall Checklist Progress** bar across all attached checklists.
+
+### Flight Telemetry
+- Below Flight Overview, the **Flight Telemetry** section displays every altimeter record logged for that flight—supporting multiple altimeters on a single launch.
+- Click **Add Flight Telemetry** (or the gauge icon in the toolbar) to enter PerfectFlite FireFly display metrics, import a Jolly Logic AltimeterThree `.xlsx` report (with interactive **Swift Charts** altitude and acceleration graphs), or attach a `.png` flight profile image. See [Altimeters & Telemetry](altimeters-telemetry.md) for details.
 
 ### Phase-Grouped Checklists
 - Checklists are grouped automatically in flight-phase order (from *Pre-Launch* through *Post-Launch*), with per-phase and per-checklist completion counters (`completed/total`).
