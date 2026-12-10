@@ -36,7 +36,7 @@ Permanently deletes all rockets, motors, locations, checklist templates, and lau
 
 ## iCloud Sync
 
-MacRocketLogger stores all records using **SwiftData** configured with **CloudKit (`.automatic`)**. When iCloud (CloudKit) is enabled in the app's Signing & Capabilities, rockets, motors, locations, checklist templates, and launches automatically sync across your macOS and iOS devices signed into the same Apple Account.
+MacRocketLogger stores all records using **SwiftData** configured with **CloudKit (`.automatic`)** and registers for silent push notifications so changes sync live across your macOS and iOS devices signed into the same Apple Account. You can check the live iCloud sync status in **Settings… (`⌘,`)** on macOS or **About** on iOS/iPadOS.
 
 ---
 

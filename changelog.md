@@ -5,6 +5,8 @@ Notable user-facing updates to **MacRocketLogger** are tracked here as features 
 ---
 
 ## 2026-12-09 (v0.9.0)
+- **Live iCloud Sync & Status:**
+  - Enabled CloudKit push sync across macOS and iOS with silent APNs registration and live sync status display in macOS Settings (`⌘,`) and iOS About.
 - **Versioning & iOS About Screen:**
   - Established semantic beta versioning starting at **`0.9.0 (1)`** across macOS and iOS.
   - Added an **About** screen on iOS/iPadOS (in the sidebar footer and Tools menu) displaying the app version, build number, Beta badge, and one-tap **Copy Version Info**.
